@@ -1,44 +1,15 @@
 # Ashen Banner — Turn-Based Tactics Atlas
 
-![Competition](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
-![Rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/huttey/best-turn-based-tactics-game-20261213-1600/rank.svg)
-![Reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/huttey/best-turn-based-tactics-game-20261213-1600/reward.svg)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/huttey/best-turn-based-tactics-game-20261213-1600/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/huttey/best-turn-based-tactics-game-20261213-1600/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
-A complete original turn-based tactics game in plain canvas JavaScript. No libraries, no network requests, runs offline from `game/index.html`.
+Ashen Banner is a turn-based tactics atlas with 24 maps across 6 chapters, 48 unit types, 96 abilities, 180 enemy types, 12 terrain types, and 40 objectives. Each battle is a complete, playable encounter with its own force, layout, and win condition.
 
-## Spec sheet
+Play is grid tactics with clear move and attack ranges, a priced damage preview before you commit, initiative turn order, and visible enemy intent — so every decision is made with the cost and the threat on screen.
 
-- **24 maps** across **6 chapters**, each with its own terrain layout, weather, enemy composition and objective
-- **48 unit types** (12 classes x 4 ranks: Recruit, Veteran, Elite, Legend)
-- **96 abilities** (24 disciplines x 4 ranks): damage, area blasts, heals, shields, dashes, stuns, poisons, buffs, overwatch
-- **180 enemy types** (30 species x 6 variants) that actually spawn on the maps
-- **12 terrain types** with real rules: forest cover, hill height, walls block line of sight, water slows, lava burns, forts defend
-- **40 objectives**: rout, seize, survive, protect, assassinate, escape, hold, cleanse — in five variants each
-- Initiative turn order, action points, move + attack range overlays, damage preview with hit % and every modifier priced in (cover, height, flank, weather, morale)
-- Enemy AI that advances, focus-fires wounded units, uses cover and telegraphs its intent
-- Status effects (poison, burn, shield, stun, blessed), morale and crits, permadeath and wounds between maps
-- Campaign map select, win/lose screens, score formula, keyboard + mouse, WebAudio sound
+Run it locally: `node serve.ts`, then open localhost in your browser. Or build the static output with `MAKEFUN_OUTPUT_DIR=out node main.ts`.
 
-## How to play
+Referral: https://make.fun/r/rsq9xkyh
 
-Click a blue unit to select it. Blue tiles are its move range, red rings are attack range.
-Hover an enemy to price the shot, click it to attack. Buttons or keys: `1`-`2` abilities,
-`O` overwatch, `H` heal, `Space` wait, `Tab` next unit, `E` end turn, `M` campaign map.
-Arrow keys move the cursor, `Enter` confirms.
-
-## Run locally
-
-```sh
-node serve.ts        # then open the local address it prints
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # build the dossier
-```
-
-## Source layout
-
-`game/src/` is split by system: `terrain.js`, `units.js`, `abilities.js`, `maps.js`,
-`campaign.js`, `engine.js` (pathfinding, line of sight, hit maths), `ai.js`,
-`render.js`, `input.js`, `audio.js`, `main.js`.
-
-Built for make.fun — join with the referral: https://make.fun/r/rsq9xkyh
-
-MIT licensed, see `LICENSE`.
+MIT license.
